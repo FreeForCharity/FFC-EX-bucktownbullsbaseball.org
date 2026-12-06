@@ -1,0 +1,24 @@
+/*
+Theme Name: Runclub
+Description: Runclub is a modern and clean Gutenverse theme for Running Club, Marathon Events, Jogging Track, and any other sports website. Elevate your online presence with a platform that exudes professionalism, inspires confidence, and fuels passion for sports.
+Author: Jegtheme
+Author URI: https://support.jegtheme.com/
+Theme URI: https://fse.jegtheme.com/runclub/
+Version: 1.0.2
+Stable tag: 1.0.2
+Requires at least: 6.2
+Tested up to: 6.6
+Requires PHP: 7.4
+License: GNU General Public License v3 or later.
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: runclub
+Tags: block-patterns,custom-logo,custom-menu,editor-style,featured-images,full-site-editing
+Copyright: © Jegtheme. All rights reserved.
+*/
+
+:root{
+    
+}
+.editor-styles-wrapper .block-editor-block-list__layout.is-root-container > .block-library-block__reusable-block-container {
+    max-width: 100%;
+}
